@@ -1,0 +1,6 @@
+# dataset is too big to be worth versioning, everyone downloads it into data/
+data/*.csv
+# python and jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
